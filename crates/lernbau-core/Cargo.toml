@@ -1,0 +1,22 @@
+[package]
+name = "lernbau-core"
+version.workspace = true
+edition.workspace = true
+description = "Logik für lernbau: Parser, Chunking, LLM-Client, Verifier, Rendering"
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "rustls-tls"] }
+sha2 = "0.10"
+minijinja = "2"
+pdf-extract = "0.8"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+quick-xml = "0.37"
+toml = "0.8"
+directories = "5"
+
+[dev-dependencies]
+tempfile = "3"
+zip = { version = "2", default-features = false, features = ["deflate"] }
