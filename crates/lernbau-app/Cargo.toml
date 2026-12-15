@@ -1,0 +1,20 @@
+[package]
+name = "lernbau-app"
+version.workspace = true
+edition.workspace = true
+description = "lernbau: Fenster, Worker-Thread und Persistenz"
+
+[[bin]]
+name = "lernbau"
+path = "src/main.rs"
+
+[dependencies]
+lernbau-core = { path = "../lernbau-core" }
+eframe = "0.29"
+rfd = "0.15"
+open = "5"
+directories = "5"
+toml = "0.8"
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
